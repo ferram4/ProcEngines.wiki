@@ -69,7 +69,7 @@ The pressure and O/F ratio is kept in multiple MixtureRatioData blocks inside th
         }
     }
 
-Each `key` must have 8 entries in it, chamber pressure, chamber temperature, nozzle exit temperature, nozzle exit pressure, nozzle exit molecular weight, nozzle exit gamma, and nozzle exit Mach.  It **must** be organized in order of **increasing chamber pressure** to be loaded correctly.  Each block **must** be organized in order of **increasing O/F ratio** to be loaded correctly.  Each block **must** have the same number of `key`s.
+Each `key` must have 8 entries in it, chamber pressure, chamber temperature, nozzle exit temperature, nozzle exit pressure, nozzle exit molecular weight, nozzle exit gamma, and nozzle exit Mach.  It **must** be organized in order of **increasing chamber pressure** to be loaded correctly.  Each block **must** be organized in order of **increasing O/F ratio** to be loaded correctly.  Each block **must** have the same number of `key`s, and they **must** have the same chamber pressures in each block.
 
 ## Calculating Data
 To generate data for the block, you will first select your desired O/F ratio in `Propellant Specification`.  You will then select your chamber pressure in `Engine Definition`, and click `Start Analysis`.  You will then go to the `Chamber Performance` tab, under `Thermodynamic Properties` and collect the necessary data for the `key`, as shown below:
