@@ -76,6 +76,8 @@ To generate data for the block, you will first select your desired O/F ratio in 
 
 [![](http://i.imgur.com/a0AAUJT.png)](http://i.imgur.com/a0AAUJT.png)
 
+**NOTE:** There are two molecular weight readouts, one labelled `(MW)` with numbers < 1, and one labelled `(M)` with numbers > 1.  Take `(M)` since that has a greater number of significant figures.
+
 It is also important to check the chemical products at the bottom of the `Thermodynamic Properties` tab to ensure there are no (or at least minimal) solids and liquids in the exhaust, since this indicates a situation that will require special handling.  Solids and liquids are identified by an abbreviation in parentheses after the chemical formula (e.g. solid graphite carbon will be `C(gr)`).  This will only occur with solid propellants or liquid propellants in the very fuel-rich or very ox-rich regions.
 
 ## Recommended Procedure
